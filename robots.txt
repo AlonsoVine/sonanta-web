@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sonanta.alonsovine.com/sitemap.xml
